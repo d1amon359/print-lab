@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-mInbSQ3xO++Y+bDrgE0lrXkIRtd/WofeZD3j0k5Yv90=' 'sha256-+R9nnnyo78iTiZhRSHauWNxxGOjWhqqY0k9oHJDGCYA='; style-src 'unsafe-inline'; img-src data: blob:; font-src data:; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-mInbSQ3xO++Y+bDrgE0lrXkIRtd/WofeZD3j0k5Yv90=' 'sha256-bAyh6OLqb8YlLSMdY6kTC0DFieaFw/w8KEBMWTqoFac='; style-src 'unsafe-inline'; img-src data: blob:; font-src data:; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#E7EBEE">
 <meta name="description" content="Печатаю фигурки и вазы на 3D-принтере в Кишинёве. Есть готовые, могу сделать по фото. Отправляю по Молдове.">
@@ -273,7 +273,7 @@ select.inp{appearance:none;-webkit-appearance:none;padding-right:40px;background
 .printing .grow{animation:grow .9s steps(14,end) both}
 .bed{fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
 
-.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:38px 22px}
 .grid.four{grid-template-columns:repeat(4,minmax(0,1fr))}
 .card{position:relative;display:flex;flex-direction:column;border-radius:var(--r)}
 .ph{position:relative;display:block;width:100%;aspect-ratio:4/5;overflow:hidden;background:var(--sunk);border-radius:var(--r);transition:transform .22s var(--ease),box-shadow .22s var(--ease)}
@@ -297,6 +297,10 @@ select.inp{appearance:none;-webkit-appearance:none;padding-right:40px;background
 .step{position:relative;z-index:1;display:inline-flex;align-items:center;border-radius:8px;background:var(--ink);color:var(--bg)}
 .step button{width:44px;height:44px;display:grid;place-items:center}
 .step .ic{width:17px;height:17px;stroke-width:2.4}
+.tocart,.steps{position:relative}
+.nomore{position:absolute;top:calc(100% + 3px);right:0;font-size:13px;font-weight:600;line-height:1.3;color:var(--muted);white-space:nowrap}
+.pick-buy .nomore{right:auto;left:0}
+.ci .nomore{position:static;display:block;margin-top:4px}
 .step b{min-width:22px;text-align:center;font-variant-numeric:tabular-nums}
 .add .ic{stroke-width:2.2}
 .ask-card{justify-content:center;padding:28px;gap:14px;border:1.5px dashed var(--edge);min-height:260px}
@@ -1154,10 +1158,10 @@ const TXT = {
   'st.concept':['Эскиз, срок скажу в чате','Schiță, termenul ți-l spun în chat','Sketch, I’ll tell you the timing in chat'],
   'card.details':['Вся информация','Toate detaliile','Full details'],'qv.title':['Выбор цвета','Alege culoarea','Choose a color'],'qv.add':['В корзину','Adaugă în coș','Add to cart'],'qv.onPhoto':['На фото: {c}','În poză: {c}','Photo shows {c}'],
   'term.ok':['В наличии {n}','În stoc: {n}','In stock: {n}'],'term.okd':['Отправлю за 1–2 дня, по Молдове едет ещё 1–3 дня. Можно забрать в Кишинёве.','Trimit în 1–2 zile, drumul mai durează 1–3 zile. Se poate lua și din Chișinău.','I ship within 1–2 days, then it travels 1–3 days. You can also pick it up in Chișinău.'],
-  'term.last':['Остался один','A rămas unul','One left'],'term.order':['Напечатаю за {d}','Îl imprim în {d}','I’ll print it in {d}'],'term.orderd':['Потом ещё 1–3 дня в дороге. Можно забрать в Кишинёве.','Apoi încă 1–3 zile pe drum. Se poate lua și din Chișinău.','Then 1–3 days on the road. You can also pick it up in Chișinău.'],
+  'st.nomore':['больше нет','altele nu am','no more left'],'term.last':['Остался один','A rămas unul','One left'],'term.order':['Напечатаю за {d}','Îl imprim în {d}','I’ll print it in {d}'],'term.orderd':['Потом ещё 1–3 дня в дороге. Можно забрать в Кишинёве.','Apoi încă 1–3 zile pe drum. Se poate lua și din Chișinău.','Then 1–3 days on the road. You can also pick it up in Chișinău.'],
   'term.concept':['Срок скажу, когда напишете','Termenul ți-l spun când îmi scrii','I’ll tell you the timing when you write'],'term.conceptd':['Это картинка, а не фото: фигурку ещё не печатал. Готовая может отличаться.','E o imagine, nu o poză: figurina n-am imprimat-o încă. Cea gata poate arăta altfel.','This is a picture, not a photo: I haven’t printed it yet. The finished figure may look different.'],'term.out':['Сейчас нет','Momentan lipsește','Not available now'],'term.outd':['Напишите, скажу, когда будет.','Scrie-mi și îți spun când apare.','Message me and I’ll tell you when it’s back.'],
   'gal.title':['Фотографии','Fotografii','Photos'],'gal.n':['Фото {a} из {b}','Fotografia {a} din {b}','Photo {a} of {b}'],'gal.zoom':['Увеличить','Mărește','Zoom in'],
-  'pd.share':['Отправить другу','Trimite unui prieten','Send to a friend'],'pd.linked':['Ссылка скопирована','Linkul a fost copiat','Link copied'],'pd.ask':['Спросить про неё','Întreabă despre ea','Ask about it'],'pd.desc':['Описание','Descriere','Description'],
+  'pd.share':['Отправить другу','Trimite unui prieten','Send to a friend'],'pd.linked':['Ссылка скопирована','Linkul a fost copiat','Link copied'],'pd.ask':['Есть вопрос?','Ai o întrebare?','Got a question?'],'pd.desc':['Описание','Descriere','Description'],
   'pd.ship':['Курьером по Молдове 1–3 дня, цена зависит от города. В Кишинёве можно забрать бесплатно. Оплата переводом на карту или наличными, когда получите.','Prin curier în Moldova 1–3 zile, prețul depinde de oraș. Din Chișinău o poți lua gratuit. Plătești prin transfer pe card sau numerar, când o primești.','By courier across Moldova in 1–3 days, the price depends on the city. Pickup in Chișinău is free. Pay by card transfer or cash when you get it.'],
   'pass.title':['Размер и материал','Mărime și material','Size and material'],'pass.h':['Высота','Înălțime','Height'],'pass.asPhoto':['Как на фото','Ca în fotografie','As in the photo'],'pass.lay':['Слои','Straturi','Layers'],'pass.layd':['если слой 0,2 мм','la un strat de 0,2 mm','at 0.2 mm per layer'],'pass.code':['Код товара','Cod produs','Item code'],
   'mat.PLA':['Матовый, мелочи видно хорошо','Mat, detaliile se văd bine','Matte, shows small details well'],'mat.PETG':['Немного блестит, крепче','Lucește puțin, e mai rezistent','Slight shine, tougher'],
@@ -1355,7 +1359,8 @@ const avg = list => list.length?list.reduce((s,r)=>s+r.st,0)/list.length:0;
 const rate = pid => {const l=revs(pid);return l.length?`<span class="rate">${I.star}<b>${num(avg(l),1)}</b> (${plural(l.length,'rev')})</span>`:''};
 const heart = p => {const on=state.fav.includes(p.id);return `<button class="heart${on?' on':''}" data-act="fav" data-id="${p.id}" data-k="fav-${p.id}" aria-pressed="${on}" aria-label="${t('fav.add')}: ${trh(p.n)}">${I.heart}</button>`};
 const demo = () => `<p class="demo">${I.info}<span>${t('rev.demo')}</span></p>`;
-const stepper = (q,act,arg,max,big) => `<div class="stepper${big?' big':''}"><button type="button" data-act="${act}" data-arg="${arg}" data-dq="-1" data-k="${act}${arg}-" aria-label="${t('a.less')}"${q<2?' disabled':''}>${I.minus}</button><span aria-live="polite">${q}</span><button type="button" data-act="${act}" data-arg="${arg}" data-dq="1" data-k="${act}${arg}+" aria-label="${t('a.more')}"${q>=max?' disabled':''}>${I.plus}</button></div>`;
+const noMore = (q,max) => q>=max&&max<MAX_QTY?`<small class="nomore">${t('st.nomore')}</small>`:'';
+const stepper = (q,act,arg,max,big) => `<div class="steps"><div class="stepper${big?' big':''}"><button type="button" data-act="${act}" data-arg="${arg}" data-dq="-1" data-k="${act}${arg}-" aria-label="${t('a.less')}"${q<2?' disabled':''}>${I.minus}</button><span aria-live="polite">${q}</span><button type="button" data-act="${act}" data-arg="${arg}" data-dq="1" data-k="${act}${arg}+" aria-label="${t('a.more')}"${q>=max?' disabled':''}>${I.plus}</button></div>${noMore(q,max)}</div>`;
 const swatches = (list,on,act) => `<div class="sw${list.length>6?' all':''}">${list.map(c=>`<button type="button" class="c-${c}${c===on?' on':''}" data-act="${act}" data-c="${c}" data-k="${act}${c}" aria-label="${trh(COL[c])}" aria-pressed="${c===on}"><i></i></button>`).join('')}</div>`;
 const seg = (list,on,act) => `<div class="seg">${list.map(([v,label])=>`<button type="button" class="${v===on?'on':''}" data-act="${act}" data-v="${v}" data-k="${act}${v}" aria-pressed="${v===on}">${label}</button>`).join('')}</div>`;
 const field = (o,k,len,{req,type='text',ph='',auto='',area,hint='',err='f.required'}={}) => {
@@ -1632,7 +1637,7 @@ const addBtn = p => `<span class="tocart" data-id="${p.id}">${addHtml(p)}</span>
 function addHtml(p){
   const q=inCart(p.id), out=stOf(p)==='out', n=trh(p.n);
   if(!q) return `<button class="add" data-act="add" data-id="${p.id}" data-k="add-${p.id}" aria-label="${t(out?'b.out':'qv.add')}: ${n}"${out?' disabled':''}>${I.plus}</button>`;
-  return `<span class="step" role="group" aria-label="${t('toast.added')}: ${n}"><button data-act="less" data-id="${p.id}" data-k="less-${p.id}" aria-label="${t('a.less')}">${I.minus}</button><b aria-live="polite">${q}</b><button data-act="add" data-id="${p.id}" data-k="add-${p.id}" aria-label="${t('a.more')}"${q>=maxQty(p)?' disabled':''}>${I.plus}</button></span>`;
+  return `<span class="step" role="group" aria-label="${t('toast.added')}: ${n}"><button data-act="less" data-id="${p.id}" data-k="less-${p.id}" aria-label="${t('a.less')}">${I.minus}</button><b aria-live="polite">${q}</b><button data-act="add" data-id="${p.id}" data-k="add-${p.id}" aria-label="${t('a.more')}"${q>=maxQty(p)?' disabled':''}>${I.plus}</button></span>${noMore(q,maxQty(p))}`;
 }
 const inCart = id => state.cart.filter(i=>i.id===id).reduce((s,i)=>s+i.q,0);
 function card(p,lv='h3',c){
@@ -1990,7 +1995,7 @@ function menuBody(){
 
 const stWord = p => p.st==='concept'?t('st.concept'):stText(p);
 function cartItem(i,n){
-  const p=byId(i.id), max=maxQty(p), s=stOf(p);
+  const p=byId(i.id), max=maxQty(p)-inCart(p.id)+i.q, s=stOf(p);
   return `<div class="ci"><a class="shot" href="#/p/${p.id}" tabindex="-1" aria-hidden="true">${pic(imgFor(p,i.c),'',null,SMALL)}${p.st==='concept'?`<span class="ai">${t('b.ai')}</span>`:''}</a>
     <div><h3><a href="#/p/${p.id}">${trh(p.n)}</a></h3>${many(p)?`<div class="ci-sub"><i class="dot-s c-${i.c}"></i>${trh(COL[i.c])}</div>`:''}<div class="ci-st ${s}">${stWord(p)}</div>${stepper(i.q,'cartq',n,max)}</div>
     <div class="ci-r">${price(lineMdl(i))}<button class="link" data-act="cartrm" data-arg="${n}" data-k="rm${n}">${t('cart.remove')}</button></div></div>`;
