@@ -2,12 +2,12 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-KHpP5COp0FiqltnGswRVuvVqySdgSg/+NHB2Sqj45EA=' 'sha256-NsnycHWk/t6wvC8Y7ZGgvS9YayNqoq1ndgtdelaG1ys='; style-src 'unsafe-inline'; img-src data: blob:; font-src data:; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-KHpP5COp0FiqltnGswRVuvVqySdgSg/+NHB2Sqj45EA=' 'sha256-RaYwsQs6RKlkTi+FuTPRfVXDBNc0D1uYKNt1wIqYNoI='; style-src 'unsafe-inline'; img-src data: blob:; font-src data:; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#E7EBEE">
 <meta name="robots" content="noindex">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2321172B'/%3E%3Ccircle cx='16' cy='7.5' r='3' fill='%23FF6A2B'/%3E%3Cpath d='M12.5 14.5h7M9.5 19.5h13M6.5 24.5h19' stroke='%23F4F0F7' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
-<title>PRINT.LAB — админка</title>
+<title>Radmir 3D Studio — админка</title>
 <script>
 (function(){var t,u;try{t=JSON.parse(localStorage.getItem('pladm_theme'));u=JSON.parse(localStorage.getItem('pladm_ui'))}catch(e){}
 if(t!=='dark'&&t!=='light')t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';
@@ -754,7 +754,7 @@ input[type=range]{width:100%;height:30px;accent-color:var(--accent)}
 
 <div class="app" id="app">
   <aside class="side">
-    <div class="logo"><span data-mark></span><span>PRINT<i>.</i>LAB<small>Админка</small></span></div>
+    <div class="logo"><span data-mark></span><span>RADMIR <i>3D STUDIO</i><small>Админка</small></span></div>
     <nav class="menu" id="menu" aria-label="Разделы"></nav>
     <div class="side-foot">
       <button data-do="help" data-tip="Как пользоваться"><span data-icon="help"></span><span class="lbl">Как пользоваться</span></button>
@@ -765,7 +765,7 @@ input[type=range]{width:100%;height:30px;accent-color:var(--accent)}
   <main><div class="wrap">
     <div class="localbar">Данные хранятся в этом браузере и на сайт пока не передаются</div>
     <div class="bar">
-      <div class="logo"><span data-mark></span><span>PRINT<i>.</i>LAB</span></div>
+      <div class="logo"><span data-mark></span><span>RADMIR <i>3D STUDIO</i></span></div>
       <button class="find" data-do="find" aria-label="Найти заказ, клиента или товар"><span data-icon="search"></span><span>Найти заказ, клиента или товар</span><kbd>/</kbd></button>
       <span class="sp"></span>
       <button class="btn d-only" data-do="open:neworder"><span data-icon="plus"></span>Записать заказ</button>
@@ -881,7 +881,7 @@ const SEED = {
   ],
   orders:[], requests:[], reviews:[],
   settings:{
-    telegram:'', phone:'', email:'', eurRate:19.5, lowStock:1, printing:false, printed:'',
+    telegram:'', phone:'37361232289', email:'', eurRate:19.5, lowStock:1, printing:false, printed:'',
     courierText:{ru:'1–3 дня. Цена зависит от города.',ro:'1–3 zile. Prețul depinde de oraș.',en:'1–3 days. The price depends on the city.'},
     pickupText:{ru:'Кишинёв, по договорённости. Бесплатно.',ro:'Chișinău, la înțelegere. Gratuit.',en:'Chișinău, by arrangement. Free.'},
     payText:{ru:'После заявки мы напишем вам. Перевод на карту или наличными при получении.',ro:'După cerere vă scriem. Transfer pe card sau numerar la primire.',en:'We will write to you after the request. Card transfer or cash on delivery.'}
